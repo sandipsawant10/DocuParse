@@ -1,0 +1,46 @@
+{
+  "name": "Full RAG",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspace",
+  "remoteUser": "root",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.black-formatter",
+        "eamodio.gitlens",
+        "njpwerner.autodocstring",
+        "KevinRose.vsc-python-indent",
+        "esbenp.prettier-vscode",
+        "usernamehw.errorlens",
+        "tamasfe.even-better-toml",
+        "aaron-bond.better-comments",
+        "ms-azuretools.vscode-docker",
+        "ms-python.flake8",
+        "ms-python.isort"
+      ],
+
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python",
+        "python.analysis.autoImportCompletions": true,
+        "python.analysis.autoSearchPaths": true,
+
+        "editor.defaultFormatter": "ms-python.black-formatter",
+        "editor.formatOnSave": true,
+
+        "[python]": {
+          "editor.defaultFormatter": "ms-python.black-formatter",
+          "editor.formatOnSave": true
+        },
+
+        "flake8.enabled": true,
+        "isort.args": [
+          "--profile",
+          "black"
+        ]
+      }
+    }
+  }
+}
